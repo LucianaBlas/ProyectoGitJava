@@ -1,4 +1,8 @@
 Penélope Cruz
 Salma Hayek
 Drew Barrymore
+<<<<<<< HEAD
 Megan Fox
+=======
+Angelina Jolie
+>>>>>>> test2
